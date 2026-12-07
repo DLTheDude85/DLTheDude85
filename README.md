@@ -1,101 +1,106 @@
-<h1>Hi, I'm Devin Lee! <br/><a href="https://github.com/DLTheDude85">Programmer</a>, <a href="https://www.linkedin.com/in/devin-lee-a606251b3/"> IT Support Professional</a> <a href=""></a></h1>
+# Hi, I'm Devin Lee 👋
 
-<h2>👨‍💻 Network Security Projects:</h2>
+**IT support professional and self-taught programmer**, working toward a Network or System Administrator role. I hold the **CompTIA A+** certification and I'm studying for **Network+** (aiming for January 2027), with Security+ after that.
 
-- <b>Docker-Powered Network Enhancement Project</b>
-  - [Strengthing Home Network Security and Add Blocking](https://devinlee.tech/archives/projects/docker-powered-network-enhancement-project-strengthening-home-network-security-and-ad-blocking)
-- <b>Cisco Phone Installation and Setup</b>
-  - [Empowering Communication In Classroom and Offices](https://devinlee.tech/archives/projects/cisco-phone-installation-and-setup-empowering-communication-in-classrooms-and-offices) <b><i></b></i>
-- <b>Configuration and Installation of New Switches </b>
-  - [Enhanced Network Performance](https://devinlee.tech/archives/projects/configuration-and-installation-of-new-switches-for-enhanced-network-performance)
-- <b>My Secure Raspberry Pi Routetr</b>
-  - [WiFi VPN Travel Router](https://devinlee.tech/archives/projects/my-secure-rasberry-pi-router-wifi-vpn-travel-router) <b><i></b></i>
-- <b>Home IT Hacking Lab</b>
-  - [Simulating Enterprise Network and Vulnerable Machines for Practical Security Experience](https://devinlee.tech/archives/projects/home-it-hacking-lab-simulating-enterprise-networks-and-vulnerable-machines-for-practical-security-experience)
-- <b>Home IT Transformation Project</b>
-  - [Optimizing Connectivity, Data Security, and Convenience for Family](https://devinlee.tech/archives/projects/home-it-transformation-project-optimizing-connectivity-data-security-and-convenience-for-family)
-<!--
-<h2>👨‍💻 PowerShell Projects:</h2>
+🌐 [**My website**](https://devinleetech.com) · 💼 [**LinkedIn**](https://www.linkedin.com/in/devin-lee-a606251b3/) · 🛠️ [**Projects**](https://devinleetech.com/projects) · 🎮 [**Games**](https://devinleetech.com/games) · ✍️ [**Blog**](https://devinleetech.com/blog)
 
-- <b>Scripting and Automation Projects:</b>
-  - [JWipe (Disk Wiping Utility)](https://github.com/joshmadakor1/Jwipe.PowerShell)
-  - [Active Directory Bulk User Creation](https://github.com/joshmadakor1/AD_PS)
-- <b>Systems Administration Projects:</b>
-  - [Windows EventLog: Failed RDP Logins Source IP to full GeoData Conversion](https://github.com/joshmadakor1/Sentinel-Lab)
-  - [FIM (File Integrity Monitor)](https://github.com/joshmadakor1/PowerShell-Integrity-FIM)
--->
-<!--
-- <b>C# (.NET Desktop Applications)</b>
-  - [Ransomware Proof of Concept (Encrypter)](https://github.com/joshmadakor1/EncrypterPOC)
-  - [Ransomware Proof of Concept (Decrypter)](https://github.com/joshmadakor1/DecrypterPOC)
-  - [Keylogger with Email Capability](https://github.com/joshmadakor1/Key-Logger-With-Email)
-- <b>Python</b>
-  - [Package Delivery Application (Datastructures and Algorithms Demo)](https://github.com/joshmadakor1/Package-Delivery-Pathfinding-Algorithm)
--->
+## 🌐 My website
 
-<h2>👨‍💻 Server and Virtualization Projects:</h2>
+[**devinleetech.com**](https://devinleetech.com) is my portfolio and services site. I designed and built all of it by hand with plain HTML, CSS and JavaScript (no framework or template), hosted on Cloudflare Pages from GitHub. It has my project write-ups, a technical blog of plain-English articles, a growing collection of browser games and the services I offer.
 
-- <b>Home Lab</b>
-  - [Website Hosting with Ubuntu Server](https://devinlee.tech/archives/projects/project-title-home-lab-website-hosting-with-ubuntu-server)
-- <b>Home Lab</b>
-  - [VMware vSphere on Dell PowerEdge Server](https://devinlee.tech/archives/projects/home-it-hacking-lab-simulating-enterprise-networks-and-vulnerable-machines-for-practical-security-experience)
+## 🛠️ IT and infrastructure projects
 
-<h2>👨‍💻 Learning and Personal Development Projects:</h2>
+Hands-on work from my home lab, my own network and the places I've worked. Each link opens the full write-up on my website.
 
-- <b>Javascript</b>
-  - [Learning Through Building Games](https://devinlee.tech/archives/projects/home-it-hacking-lab-simulating-enterprise-networks-and-vulnerable-machines-for-practical-security-experience)
-- <b>Laptop Recycling and Refurbishment</b>
-  - [Ethical Practices](https://devinlee.tech/archives/projects/ethical-laptop-recycling-and-refurbishment)
-- <b>Python</b>
-  - [YouTube Downloader](https://github.com/DLTheDude85/YouTube-Downloader)
+| Project | What it is |
+|---|---|
+| [Home IT Hacking Lab](https://devinleetech.com/project-hacking-lab) | A Proxmox security lab being rebuilt with segmented networks, Windows and Ubuntu servers and practice vulnerable machines |
+| [Home Networking](https://devinleetech.com/project-networking) | Wi-Fi, network organisation, device connectivity, remote access and security |
+| [TrueNAS Home Server](https://devinleetech.com/project-truenas) | Plex, Immich and Mealie in Docker containers, managed with Portainer and Homarr |
+| [Home Assistant Smart Home](https://devinleetech.com/project-home-assistant) | Lights, plugs, sensors, cameras, automations and a tablet dashboard |
+| [Travel Router](https://devinleetech.com/project-travel-router) | Pocket-sized Wi-Fi 6 router with Tailscale and AdGuard Home for safer hotel and airport Wi-Fi |
+| [Network Switch Upgrade](https://devinleetech.com/project-nha-switch-upgrade) | Switches, cabling, cable termination and wireless access points in five classrooms and a gym |
+| [Classroom Projector Installation](https://devinleetech.com/project-projector-installation) | Led a summer project replacing projectors in more than 30 classrooms |
+| [PC Repair and Upgrades](https://devinleetech.com/project-pc-repair) | Freelance repairs, upgrades and refurbishment, with a touchscreen-replacement case study |
+| [Web Development](https://devinleetech.com/project-web-development) | This portfolio, my browser games, a technical blog and a services site |
 
+[See all projects →](https://devinleetech.com/projects)
 
-<h2>👨‍💻 Other Technical Projects:</h2>
+I also do laptop refurbishment and responsible recycling. [Get in touch](https://devinleetech.com/contact) if you would like to know more.
 
-- <b>Projector Installation Expertise</b>
-  - [Elevating Classroom Learning with Professional Setup](https://devinlee.tech/archives/projects/projector-installation-expertise-elevating-classroom-learning-with-professional-setup)
-- <b>Smart LED Lighting Installation</b>
-  - [With WLED](https://devinlee.tech/archives/projects/smart-led-lighting-installation-with-wled-control)
+## 🎮 Browser games, built from scratch
 
+I'm building a collection of games in plain HTML, CSS and JavaScript with no libraries, to learn by doing. They run on phones and desktops, and every game has its own README, screenshot and code. They range from small classics to a full store-management simulation.
 
-<!--
-<h2>📺 Popular YouTube Videos</h2>
+**[▶ Play them all](https://devinleetech.com/games)**
 
-- [How to get into Cybersecurity Starting From Zero](https://www.youtube.com/watch?v=a83ASGn_V_s)
-- [A Day in the Life of a Cybersecurity Anayst](https://www.youtube.com/watch?v=uHy3oM7NnoU)
-- [How to Create a KeyLogger (C#)](https://www.youtube.com/watch?v=N-L9hklSlNk)
-- [Ransomware Demonstration (C#)](https://www.youtube.com/watch?v=OfvdQeh79s0)
-- [Is WGU Legit?](https://www.youtube.com/watch?v=E2MwRWxDBkA)
--->
+### Quick classics
 
-<h2> 🤳 Connect with me:</h2>
+| Game | Highlights | Play | Code |
+|---|---|---|---|
+| **Tic Tac Toe** | Play X against a computer that wins when it can and blocks when it must | [Play](https://devinleetech.com/games/tic-tac-toe/) | [Repo](https://github.com/DLTheDude85/tic-tac-toe-game) |
+| **Rock Paper Scissors** | Beat the computer, with a score and round history | [Play](https://devinleetech.com/games/rock-paper-scissors/) | [Repo](https://github.com/DLTheDude85/Rock-Paper-Scissors) |
+| **War** | The card game, with tie-break wars and an ES-module deck class | [Play](https://devinleetech.com/games/war/) | [Repo](https://github.com/DLTheDude85/War-Game) |
+| **Simon Memory Game** | Repeat the pattern as it speeds up; normal and strict modes | [Play](https://devinleetech.com/games/simon-game/) | [Repo](https://github.com/DLTheDude85/Simon-Says-Game) |
+| **Snake** | Modular code, keyboard and swipe controls, saved high score | [Play](https://devinleetech.com/games/snake/) | [Repo](https://github.com/DLTheDude85/Snake-Game) |
+| **Are You Smarter Than a 5th Grader?** | 32-question quiz with a report card | [Play](https://devinleetech.com/games/quiz-app/) | [Repo](https://github.com/DLTheDude85/quiz-app) |
+| **Halloween Card Matching** | Accessible memory game with three difficulties and personal bests | [Play](https://devinleetech.com/games/matching-game/) | [Repo](https://github.com/DLTheDude85/Card-Matching-Game) |
+| **Battleships** | Play the computer; live multiplayer built on a Cloudflare Worker (switched on later) | [Play](https://devinleetech.com/games/battleships/) | [Repo](https://github.com/DLTheDude85/Battleships-game) |
 
-<!--
-[<img align="left" alt="JoshMadakor | YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
-[<img align="left" alt="JoshMadakor | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
-[<img align="left" alt="JoshMadakor | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
--->
-[<img align="left" alt="JoshMadakor | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
+### Puzzle and logic
 
+| Game | Highlights | Play | Code |
+|---|---|---|---|
+| **Hangman** | Six categories, hints and win streaks | [Play](https://devinleetech.com/games/hangman/) | [Repo](https://github.com/DLTheDude85/Hangman) |
+| **Word Guess** | Daily and random five-letter word puzzles | [Play](https://devinleetech.com/games/word-guess/) | [Repo](https://github.com/DLTheDude85/Word-Guess) |
+| **Minesweeper** | Safe first click, flood fill, chording and long-press flags | [Play](https://devinleetech.com/games/minesweeper/) | [Repo](https://github.com/DLTheDude85/Minesweeper) |
+| **Sudoku** | Solver and generator with single-solution puzzles, notes and a saved game | [Play](https://devinleetech.com/games/sudoku/) | [Repo](https://github.com/DLTheDude85/Sudoku) |
+| **2048** | Slide and merge on 4x4, 5x5 or 6x6 boards, with undo | [Play](https://devinleetech.com/games/2048/) | [Repo](https://github.com/DLTheDude85/2048-Game) |
+| **Connect Four** | Computer opponent using negamax with alpha-beta pruning | [Play](https://devinleetech.com/games/connect-four/) | [Repo](https://github.com/DLTheDude85/Connect-Four) |
 
-<!--
-[twitter]: https://twitter.com/joshmadakor
-[youtube]: https://www.youtube.com/c/joshmadakor
-[instagram]: https://www.instagram.com/joshmadakor/
--->
-[linkedin]: https://www.linkedin.com/in/devin-lee-a606251b3/
+### Arcade action
 
-<!--
-**joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+| Game | Highlights | Play | Code |
+|---|---|---|---|
+| **Whack-a-Mole** | Combos, golden moles and bombs | [Play](https://devinleetech.com/games/whack-a-mole/) | [Repo](https://github.com/DLTheDude85/Whack-a-mole) |
+| **Pong** | One or two players, with a computer opponent in three levels | [Play](https://devinleetech.com/games/pong/) | [Repo](https://github.com/DLTheDude85/Pong) |
+| **Brick Breaker** | Five levels and power-ups | [Play](https://devinleetech.com/games/brick-breaker/) | [Repo](https://github.com/DLTheDude85/Brick_Breaker) |
+| **Space Invaders** | Erodable shields, bonus UFO and wave after wave | [Play](https://devinleetech.com/games/space-invaders/) | [Repo](https://github.com/DLTheDude85/Space_Invaders) |
+| **Flappy Flyer** | One-button flying through gates | [Play](https://devinleetech.com/games/flappy-flyer/) | [Repo](https://github.com/DLTheDude85/Flappy_flyer) |
+| **Platform Jumper** | Endless climb with springs, stars and crumbling platforms | [Play](https://devinleetech.com/games/platform-jumper/) | [Repo](https://github.com/DLTheDude85/Platform_Jumper) |
+| **Top Down Racer** | Spline-based tracks and adaptive rival drivers | [Play](https://devinleetech.com/games/top-down-racer/) | [Repo](https://github.com/DLTheDude85/Top_Down_Racer) |
+| **Zombie Survival** | Auto-aim survival over eight nights with upgrades | [Play](https://devinleetech.com/games/zombie-survival/) | [Repo](https://github.com/DLTheDude85/Zombie_Survival) |
 
-Here are some ideas to get you started:
+### Strategy and simulation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...            
-- ⚡ Fun fact: ...
--->
+| Game | Highlights | Play | Code |
+|---|---|---|---|
+| **Dungeon Escape** | Turn-based dungeon crawler with generated floors and fog of war | [Play](https://devinleetech.com/games/dungeon-escape/) | [Repo](https://github.com/DLTheDude85/Dungeon_Escape) |
+| **Tower Defense** | Four tower types, upgrades and 15 waves | [Play](https://devinleetech.com/games/tower-defense/) | [Repo](https://github.com/DLTheDude85/Tower_Defense_Game) |
+| **Computer Shop** | Store-management simulation: the capstone of the collection | [Play](https://devinleetech.com/games/computer-shop/) | [Repo](https://github.com/DLTheDude85/Computer_Shop) |
+
+## 🐍 Python tools
+
+- [YouTube-Downloader](https://github.com/DLTheDude85/YouTube-Downloader): a Python tool for downloading videos
+- [Video-to-Audio-converter](https://github.com/DLTheDude85/Video-to-Audio-converter): converts video files to audio
+- [PhotoEditor](https://github.com/DLTheDude85/PhotoEditor): a Python photo editor
+
+## 🧰 What I work with
+
+- **Networking and security:** home and classroom network design, switches and cabling, Wi-Fi, VPNs (Tailscale), DNS filtering (AdGuard Home), a Proxmox security lab
+- **Servers and self-hosting:** TrueNAS, Docker, Portainer, Ubuntu Server, Plex, Immich, Home Assistant
+- **Programming:** HTML, CSS, JavaScript (canvas games, game AI, saved data), Python
+- **Web:** Cloudflare Pages, GitHub, SEO tooling, responsive and accessible design
+- **Support:** PC repair and upgrades, refurbishment, classroom technology
+
+## 🎯 Right now
+
+- Studying for CompTIA Network+
+- Rebuilding my home hacking lab with segmented networks
+- Writing more articles for my blog, rewriting my older project write-ups and adding to the game collection
+
+## 🤳 Connect with me
+
+- 🌐 Website: [devinleetech.com](https://devinleetech.com)
+- 💼 LinkedIn: [Devin Lee](https://www.linkedin.com/in/devin-lee-a606251b3/)
+- ✉️ Contact: [devinleetech.com/contact](https://devinleetech.com/contact)
